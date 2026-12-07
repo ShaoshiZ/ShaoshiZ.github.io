@@ -57,6 +57,12 @@
   ],
   "publications": [
     {
+      "name": "Optimizing biophysical large-scale brain circuit models with deep neural networks",
+      "publisher": "Nature Methods",
+      "releaseDate": "2026-12-07",
+      "url": "https://doi.org/10.1038/s41592-026-03292-7"
+    },
+    {
       "name": "Excitation–inhibition imbalance links amyloid pathophysiology to cognition in non-demented individuals",
       "publisher": "Alzheimer's & Dementia",
       "releaseDate": "2026-09-30",
